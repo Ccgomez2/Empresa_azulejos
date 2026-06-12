@@ -2,8 +2,8 @@
 #include <PubSubClient.h>
 
 // ----------- WIFI -----------
-const char* ssid = "IphoneCarlita";
-const char* password = "Albertitoo22";
+const char* ssid = "XXXXX";
+const char* password = "XXXXX";
 
 // ----------- MQTT -----------
 const char* mqtt_server = "broker.hivemq.com";
